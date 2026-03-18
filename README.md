@@ -2,20 +2,20 @@
 
 Python Developer | Machine Learning | Blockchain | Medical Laboratory Scientist
 
-Based in Port Harcourt, Nigeria. I build things that solve problems — web apps, ML models, and smart contract systems. I completed Harvard's CS50P and have been applying that foundation to real-world projects ever since.
+Based in Nigeria. I build systems that solve problems: web apps, ML models, and smart contract systems.
 
 ---
 
 ## 🚀 Projects
 
-### 🧠 Titanic Survival Predictor — Machine Learning
+### 🧠 Titanic Survival Predictor - Machine Learning
 > Predicting passenger survival using a Random Forest classifier
 
 - Built an end-to-end ML pipeline with **pandas** and **scikit-learn**
 - Engineered features: passenger titles (via regex), family size, solo-traveller flag
 - Achieved **~82% accuracy** on the Kaggle Titanic dataset
 - Evaluated with accuracy, precision, recall, confusion matrix, and feature importances
-- Key finding: Fare, Age, and Title_Mr were the top 3 predictors — matching the historical "women and children first" policy
+- Key finding: Fare, Age, and Title_Mr were the top 3 predictors, matching the historical "women and children first" policy
 
 **Tech:** Python, pandas, scikit-learn, Random Forest, StandardScaler, GitHub
 
@@ -50,7 +50,6 @@ Based in Port Harcourt, Nigeria. I build things that solve problems — web apps
 ---
 
 ## 📚 Currently learning
-- Kaggle competition submissions
 - Hyperparameter tuning with GridSearchCV
 - Expanding into more ML algorithms (XGBoost, Logistic Regression)
 
